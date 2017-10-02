@@ -6,7 +6,6 @@ npm-debug.log
 *.old
 .idea
 .zedstate
-.vscode
 
 coverage
 coverage.html
@@ -54,3 +53,4 @@ logs/
 ######################
 .DS_Store*
 Icon?
+config.bat
